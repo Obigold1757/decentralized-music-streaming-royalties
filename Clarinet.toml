@@ -1,0 +1,16 @@
+[project]
+name = "decentralized-music-streaming-royalties"
+description = "Blockchain project: decentralized-music-streaming-royalties"
+authors = ["Obigold1757 <>"]
+telemetry = false
+cache_dir = ".clarinet"
+requirements = []
+
+[contracts.music-streaming-ledger]
+path = "contracts/music-streaming-ledger.clar"
+depends_on = []
+
+[contracts.collaborative-royalty-splitter]
+path = "contracts/collaborative-royalty-splitter.clar"
+depends_on = []
+
